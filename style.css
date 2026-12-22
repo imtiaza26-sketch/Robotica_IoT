@@ -1,0 +1,14 @@
+.intestazione{
+    font-family: system-ui, sans-serif;
+    font-size: 16px;
+	background-color:#99c7df;
+	border-bottom: solid 6px #60a8cd;
+	display: flex;
+}
+
+.titolo{
+	
+	text-align: right;
+	padding-right: 50px;
+	padding-top:40px;
+}
