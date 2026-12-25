@@ -1,21 +1,33 @@
 .intestazione{
+	background-image:
+		/*linear-gradient --> crea una sfumatura tra 2 colori*/
+        linear-gradient(to right, /*right --> va da sinistra verso destra*/
+        rgba(0, 10, 25, 0.85), /*colore blu molto scuro, quasi nero*/
+        rgba(0, 10, 25, 0.1)), /*stesso colore ma molto trasparente*/
     background-image: url('Immagini/sfondo_header.png');
     background-repeat: no-repeat; /*l'immagine non si ripeta */
     background-position: center;  /* Allinea al centro (sia orizzontale che verticale) */
-    background-size: cover;
-	border-bottom: solid 6px #60a8cd;
+    background-size: cover; /*fa in modo che l'immagine copra tutto lo spazio*/
+	min-height: 320px; /*imposta un'altezza minima di 320px, lhedear potrà essere più alto se il contenitore lo richiede*/
 	display: flex;
+    align-items: center;
+	border-bottom: solid 8px #FF7A1A /*arancione neon*/; 
 }
 
 .titolo{
-    display: flex;
-    flex-direction: column;
-    font-family: system-ui, sans-serif;
-    font-size: 30px;
-	color: white;
-	text-align: right;
-    /*Padding*/
-    padding-left: 12px;
-	padding-right: 50px;
-	padding-top:40px;
+    text-align: left;
+    font-family: Poppins, sans-serif;
+    color: #FFFFFF; /*bianco puro*/
+}
+.titolo h1 {
+    font-size: 58px;
+    font-weight: 700;
+    margin: 0; /*Elimina lo spazio esterno predefinito di h1*/
+}
+
+.titolo p {
+    font-size: 19px;
+    font-weight: 400;
+    color: #CBD5E1; /*grigio chiaro*/
+    margin-top: 12px;
 }
